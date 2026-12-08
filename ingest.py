@@ -30,7 +30,7 @@ def goi_api(url, params=None, so_lan_thu=3):
         time.sleep(2 ** (lan - 1))
 
 
-def lay_tat_ca(page_size=10):
+def lay_tat_ca(page_size=20):
     ket_qua, page = [], 1
     while True:
         rows = goi_api(URL, {"_page": page, "_limit": page_size})
