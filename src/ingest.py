@@ -8,6 +8,7 @@ import requests
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 
 URL = "https://jsonplaceholder.typicode.com/posts"
+PAGE_SIZE = 10
 TRUONG_BAT_BUOC = ["id", "userId", "title"]
 MA_THU_LAI = {429, 500, 502, 503, 504}
 
@@ -30,7 +31,7 @@ def goi_api(url, params=None, so_lan_thu=3):
         time.sleep(2 ** (lan - 1))
 
 
-def lay_tat_ca(page_size=20):
+def lay_tat_ca(page_size=PAGE_SIZE):
     ket_qua, page = [], 1
     while True:
         rows = goi_api(URL, {"_page": page, "_limit": page_size})
