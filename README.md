@@ -9,8 +9,9 @@ Script Python lấy dữ liệu từ API công khai, làm sạch và lưu thành
 - Ghi Parquet theo ngày, chạy lại không bị trùng dữ liệu (idempotent)
 
 ## Cách chạy
-pip install pandas requests pyarrow
-python ingest.py
-
+```bash
+pip install -r requirements.txt
+python src/ingest.py
+```
 ## Kết quả
 File `data/bronze/posts_<ngày>.parquet`
