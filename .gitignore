@@ -1,6 +1,9 @@
 data/
-venv
-__pycache--/
+venv/
+__pycache__/
 *.parquet
-.env
+*.csv
 loi.json
+.env
+*.log
+.vscode/
