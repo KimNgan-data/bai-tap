@@ -7,6 +7,9 @@ Script Python lấy dữ liệu từ API công khai, làm sạch và lưu thành
 - Tách bản ghi lỗi ra `loi.json`
 - Làm sạch bằng pandas (bỏ trùng, chuẩn hoá tiêu đề)
 - Ghi Parquet theo ngày, chạy lại không bị trùng dữ liệu (idempotent)
+## Yeu cau
+- Python 3.10 tro len
+- Ket noi internet (de goi API)
 
 ## Cách chạy
 ```bash
