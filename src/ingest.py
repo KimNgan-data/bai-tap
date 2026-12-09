@@ -69,14 +69,14 @@ def main():
     df = lam_sach(hop_le)
 
     os.makedirs("data/bronze", exist_ok=True)
-    duong_dan = f"data/bronze/posts_{date.today().isoformat()}.parquet"
-    df.to_parquet(duong_dan, index=False)
+    duong_dan_parquet = f"data/bronze/posts_{date.today().isoformat()}.parquet"
+    df.to_parquet(duong_dan_parquet, index=False)
 
     with open("loi.json", "w", encoding="utf-8") as f:
         json.dump(loi, f, ensure_ascii=False, indent=2)
 
     logging.info("Lấy %d bản ghi, hợp lệ %d, lỗi %d, sau làm sạch còn %d -> %s",
-                 len(ban_ghi), len(hop_le), len(loi), len(df), duong_dan)
+                 len(ban_ghi), len(hop_le), len(loi), len(df), duong_dan_parquet)
 
 
 if __name__ == "__main__":
