@@ -55,7 +55,10 @@ def tach_hop_le(ban_ghi):
 
 def lam_sach(hop_le):
     df = pd.DataFrame(hop_le)
+    so_truoc = len(df)
     df = df.drop_duplicates(subset="id")
+    if so_truoc != len(df):
+        logging.warning("Da bo %d ban ghi trung id", so_truoc -len(df))
     df["title"] = df["title"].str.strip().str.lower()
     return df
 
